@@ -371,7 +371,7 @@ function privacyView() {
 <li>We never see or store payment details or home addresses. Purchases happen on Amazon or Throne under their own privacy policies.</li>
 <li>We don't sell your data or show ads inside Yoink.</li></ul>
 <h3>Where it lives</h3><p>Data is stored with Google Firebase (US). The site is hosted on GitHub Pages.</p>
-<h3>Your choices</h3><p>You can delete your sparks anytime. To delete your account and data, email <a class="link" href="mailto:rahulia73@gmail.com">rahulia73@gmail.com</a> and it will be removed.</p>`);
+<h3>Your choices</h3><p>You can delete your sparks anytime. To delete your account and data, email <a class="link" href="mailto:rogarchlinux@gmail.com">rogarchlinux@gmail.com</a> and it will be removed.</p>`);
 }
 
 function render() {
